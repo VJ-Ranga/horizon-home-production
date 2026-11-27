@@ -14,6 +14,7 @@ const menuLinks = [
   { name: "Gamified Exploration", path: horizonUrl("/gamified-exploration") },
   { name: "Sustainability Dashboard", path: horizonUrl("/sustainability-dashboard") },
   { name: "Stakeholder Based Summary", path: horizonUrl("/stakeholder-based-summary") },
+  { name: "Financial & Non-Financial Performance", path: horizonUrl("/financial-review") },
 ];
 
 const darkPages = ['/ai-assistant', '/user-profiles'];
